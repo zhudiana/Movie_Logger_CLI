@@ -1,7 +1,5 @@
 # MovieLogger
 
-#### Description:
-
 MovieLog is a command-line tool, written in Python, that builds a personal movie database one title at a time. You give it the name of a movie, it looks the movie up in the OMDb API, keeps the six details I care about (title, year, director, genre, IMDb rating and runtime), and appends them as a new row to a CSV file. Run it ten times with ten titles and you have a spreadsheet-ready list of ten movies.
 
 I built it as my final project for CS50's Introduction to Programming with Python. It brings together three skills I wanted to practice together: pulling data from a web API and writing it to a CSV, building a command-line interface with `argparse`, and loading secrets from a `.env` file while handling errors cleanly.
